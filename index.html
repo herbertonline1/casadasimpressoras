@@ -501,6 +501,37 @@
 
     </div>
 
+    <a href="https://wa.me/5581995272125" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i> 
+        <span class="whatsapp-text">Fale Conosco</span>
+    </a>
+
+    <style>
+        @keyframes float {
+            0%, 100% {
+                transform: translateY(0px);
+            }
+            50% {
+                transform: translateY(-10px);
+            }
+        }
+        
+        .whatsapp-float {
+            animation: float 3s ease-in-out infinite;
+            border-radius: 50px;
+        }
+
+        @media (max-width: 768px) {
+            .whatsapp-float {
+                padding: 16px 20px;
+            }
+            
+            .whatsapp-text {
+                display: none;
+            }
+        }
+    </style>
+
     <footer>
         <p style="font-size: 18px; margin-bottom: 10px;"><strong><i class="fas fa-print"></i> Casa das Impressoras Recife</strong></p>
         <p style="margin-bottom: 20px; color: #b0b0b0;">Sua assistência técnica especializada</p>
